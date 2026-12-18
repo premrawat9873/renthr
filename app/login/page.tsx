@@ -416,7 +416,7 @@ export default function LoginPage() {
               <span className="font-sora text-[1.05rem] font-medium text-[#1a1a1a] tracking-tight">
                 rent
               </span>
-              <span className="font-sora text-[1.05rem] font-bold text-[#1a1a1a] bg-[#f5bc00] px-2.5 py-[3px] rounded-md">
+              <span className="font-sora text-[1.05rem] font-semibold text-[#2f5f52] bg-[#d4e3d8] px-2.5 py-[3px] rounded-lg">
                 hour
               </span>
             </div>

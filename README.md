@@ -31,8 +31,8 @@ MESSAGE_ENCRYPTION_SECRET="<long-random-secret>"
 3. Redirect URLs to configure (keep both local and prod):
 
 - Local dev: `http://localhost:3000` and `http://localhost:3000/auth/callback`
-- Production Supabase Auth: `https://renthour.in/auth/callback` and set **Site URL** to `https://renthour.in`
-- Production NextAuth (Google): `https://renthour.in/api/auth/callback/google`; set `NEXTAUTH_URL` and `NEXT_PUBLIC_SITE_URL` to `https://renthour.in`
+- Production Supabase Auth: `https://renthr.vercel.app/auth/callback` and set **Site URL** to `https://renthr.vercel.app`
+- Production NextAuth (Google): `https://renthr.vercel.app/api/auth/callback/google`; set `NEXTAUTH_URL` and `NEXT_PUBLIC_SITE_URL` to `https://renthr.vercel.app`
 
 After saving env vars, restart the dev server.
 
@@ -124,7 +124,7 @@ GOOGLE_CLIENT_IDS="<web-client-id>,<android-client-id>,<ios-client-id>"
 {
 	"delivery": {
 		"delivery_method": "https://schemas.openid.net/secevent/risc/delivery-method/push",
-		"url": "https://renthour.in/api/auth/risc"
+		"url": "https://renthr.vercel.app/api/auth/risc"
 	},
 	"events_requested": [
 		"https://schemas.openid.net/secevent/risc/event-type/sessions-revoked",

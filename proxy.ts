@@ -6,8 +6,7 @@ import { CSRF_COOKIE_NAME, CSRF_HEADER_NAME } from '@/lib/csrf-constants';
 
 // Strict client allowlist - only website and signed mobile app requests.
 const ALLOWED_WEB_ORIGINS = new Set([
-  'https://renthour.in',
-  'https://www.renthour.in',
+  'https://renthr.vercel.app',
 ]);
 
 if (process.env.NODE_ENV !== 'production') {
